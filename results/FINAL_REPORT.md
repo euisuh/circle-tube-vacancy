@@ -30,6 +30,8 @@ V(0,2)=0.156461653859154…, V(1/3,2)=0.162173010171056…, c_*=5.54700825580342
 - Not found in accessible literature: planar tube-vacancy formula, golden phase family with convex-order minimality and threshold, planar characterization of bounded type. Bounded search; not a novelty certificate.
 - Rating: upper-end short note (e.g. Experimental Math / Monthly-type venue), not specialist paper. Drops to exposition if Coelho 2004 or Dzhalilov–Khomidov 2024 (unread) state the phase-x family.
 
+Theorem labels (as in manuscript/README): A = spatial dephasing, B = uniform-gap envelope (all irrational angles), C = golden / noble angle.
+
 ## Remaining risks
 
 1. Unread full texts: Coelho 2004, Dzhalilov–Khomidov 2024, Fan–Schmeling 2002, Alessandri–Berthé 1998.

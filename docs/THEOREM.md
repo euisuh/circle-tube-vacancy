@@ -1,7 +1,8 @@
 # Theorems and complete proofs — 2026-11-14
 
-> Numbering note (2026-11-14): manuscript Theorem A = Theorem A here; manuscript Theorem B
-> (uniform-gap envelope) = Theorem C here; manuscript Theorem C (golden) = Theorem B here.
+> Numbering note: labels now match the manuscript and README. Theorem A = spatial dephasing;
+> Theorem B = uniform-gap envelope (all irrational angles); Theorem C = golden / noble angle.
+> (Before this note, this file had B and C swapped; statements are unchanged.)
 
 Status label: **audited argument (internal), pending independent adversarial review**
 (see `docs/reviews/PROOF_REVIEW.md` once written). Supersedes the proof sketch in
@@ -102,7 +103,7 @@ F_jλ^{j−1}+F_{j−1}λ^j=1). Independent check: `certify.py` verifies the sta
 Z[λ] arithmetic for **every** 2≤N≤3000 (results/certify-golden.json). The angles θ_j are
 a translate of {2πjβ}, so their gaps are 2π times these.
 
-## Theorem B (golden / noble angle: full limit set, liminf, threshold)
+## Theorem C (golden / noble angle: full limit set, liminf, threshold)
 
 Let β be golden (or any noble β∈(0,1/2), i.e. continued fraction eventually all 1's;
 see B.6). u=π/(√5λ²) (=πC). For x∈[0,λ] let μ_x be the probability law with atoms
@@ -170,11 +171,11 @@ Strictness itself is proved by B.4; intervals only certify the digits.
 If β has partial quotients a_{k+1}=1 for all k ≥ k_0, the same three-distance theorem
 gives, for N=q_k+s, 0≤s<q_{k−1}, gaps η_{k−1},η_k,η_{k−2} with counts N−q_{k−1}, s,
 q_{k−1}−s (η_j=‖q_jβ‖). With q_{k−1}/q_k→λ, η_k/η_{k−1}→λ and q_kη_{k−1}+q_{k−1}η_k=1
-one gets q_kη_{k−2}→1/(√5λ²), so x_N=s/q_k yields the same family μ_x; Theorem B holds with
+one gets q_kη_{k−2}→1/(√5λ²), so x_N=s/q_k yields the same family μ_x; Theorem C holds with
 a=cos πβ, Q=sin πβ. (Index bookkeeping here is checked against B.1 only for golden; the
 numerical check for a non-golden noble β is listed as an open verification item.)
 
-## Theorem C (all irrational angles: uniform-gap envelope detects bounded type)
+## Theorem B (all irrational angles: uniform-gap envelope detects bounded type)
 
 β∈(0,1/2) irrational, partial quotients a_k, convergent denominators q_k, η_k=‖q_kβ‖.
 Define the **uniform-gap value**

@@ -37,7 +37,7 @@ peer reviewed. AI assistance is disclosed in the paper.
 
 ## Reproduce
 
-Python 3 with NumPy and mpmath (used: Python 3.14.7, NumPy 2.5.3, mpmath 1.3.0); pdflatex for the paper.
+Python 3 with NumPy and mpmath (`pip install -r requirements.txt`; used: Python 3.14.7, NumPy 2.5.3, mpmath 1.3.0); pdflatex for the paper.
 
 ```sh
 python3 -m unittest -v                     # 13 tests
@@ -56,3 +56,7 @@ results are not certified except the interval computations in `certify.py`.
 `AGENTS.md`, `docs/PLAN.md`, `docs/BIBLIOGRAPHY.md`, `docs/MATHEMATICS.md`,
 `docs/PROOF_AUDIT.md`, `docs/EXPERIMENTS.md` and `HANDOFF-codex-1.md` record the research
 process, including superseded statements; `docs/THEOREM.md` and the manuscript are current.
+
+## License and citation
+
+MIT, see `LICENSE`. Citation metadata is in `CITATION.cff`.

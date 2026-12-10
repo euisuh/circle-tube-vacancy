@@ -2,7 +2,7 @@
 
 Read README.md, docs/HISTORY.md, docs/MATHEMATICS.md, docs/PROOF_AUDIT.md,
 docs/BIBLIOGRAPHY.md, docs/PLAN.md, then results and current Git diff.
-This standalone workspace is /Users/uiseo/Documents/Circle Research.
+This standalone workspace is the original local workspace.
 Never write research artifacts to phd-prep. No external publishing or contacting authors.
 
 Source of truth: files here and saved command outputs, not prior model confidence.

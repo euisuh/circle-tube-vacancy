@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or the results, please cite it as below."
+title: "Shrinking tubes around a circular billiard orbit: spatial dephasing and arithmetic oscillation of the uncovered area"
+type: software
+authors:
+  - family-names: Jeong
+    given-names: Euisuh
+repository-code: "https://github.com/euisuh/circle-tube-vacancy"
+license: MIT
